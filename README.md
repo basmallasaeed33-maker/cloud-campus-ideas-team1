@@ -17,3 +17,13 @@ Students who need a room or equipment, and the staff who manage those resources.
 - No double bookings, because everything is in one place.
 - Students save time instead of walking around campus.
 - Staff can see how rooms and equipment are used.
+## Proposed Idea
+- A web page where students can view available rooms and equipment
+- Students can book a time slot
+- Admins can approve or cancel bookings
+- Bookings are shown in a shared calendar
+
+## Benefits
+- Prevents double bookings
+- Saves time for students and staff
+- Makes room usage easier to track
